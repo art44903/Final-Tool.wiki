@@ -1,1 +1,7 @@
-Welcome to the Final-Tool wiki!
+# Flow of ลงทะเบียนจองคิวฉีดยา
+
+มี features หลัก ๆ ดังนี้
+
+## Features: ระบุหมายเลขโทรศัพท์
+## Features: ลงทะเบียนข้อมูลรับวัคซีน
+## Features: ตรวจสอบข้อมูล
